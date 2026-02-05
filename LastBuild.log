@@ -1,0 +1,979 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2025.3.22.0" projectFile="C:\Users\louis\Documents\CNED\BTS\Deuxième année\AP\AP2\MediaTekDocumentsDoc.shfbproj" started="05/02/2026 01:30:37">
+<buildStep step="Initializing">
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
+Locating components in the following folder(s):
+    C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components
+Using framework reflection data for &#39;.NET Framework 4.7.2&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Default2022&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022&#39;
+Loading and initializing plug-ins...
+Website Table of Contents Generator Version 2025.3.22.0
+Copyright &#169; 2006-2025, Eric Woodruff, All Rights Reserved
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\MediaTekDocuments\MediaTekDocuments\bin\Debug\MediaTekDocuments.xml
+Source: C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\MediaTekDocuments\MediaTekDocuments\bin\Debug\MediaTekDocuments.exe
+    Found assembly &#39;C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\MediaTekDocuments\MediaTekDocuments\bin\Debug\MediaTekDocuments.exe&#39;
+
+Copying XML comments files
+    C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\MediaTekDocuments\MediaTekDocuments\bin\Debug\MediaTekDocuments.xml -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\MediaTekDocuments.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (fr-FR, Fran&#231;ais (France))...
+    Last step completed in 00:00:00,0040
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00,0190
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\MSBuild\Current\Bin\MSBuild.exe - GenerateRefInfo-8aa02364-c5f4-411f-b71f-929e1b025e6b.proj]
+La g‚n‚ration a d‚marr‚ 05/02/2026 01:30:38.
+Projet &quot;C:\Users\louis\Documents\CNED\BTS\DeuxiŠme ann‚e\AP\AP2\Help\Working\GenerateRefInfo-8aa02364-c5f4-411f-b71f-929e1b025e6b.proj&quot; sur le noud 1 (cibles par d‚faut).
+PrepareForBuild:
+  Cr‚ation du r‚pertoire &quot;obj\Debug\&quot;.
+GenerateBindingRedirects:
+  Aucune redirection de liaison sugg‚r‚e … partir de ResolveAssemblyReferences.
+GenerateRefInfo:
+  Microsoft.Build (v16.11.6+a918ceb31339d7d4a383ca4c79bbc4c612bf25f3)
+  &#184; Microsoft Corporation. All rights reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Using framework redirect &#39;System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39; in place of &#39;System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39;
+  Using framework redirect &#39;System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39; in place of &#39;System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089&#39;
+  Using framework redirect &#39;System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
+  Using framework redirect &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
+  Using framework redirect &#39;Accessibility, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;Accessibility, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
+  Wrote information on 7 namespaces, 30 types, and 614 members
+  Merging duplicate type and member information
+  Merged 0 duplicate type(s) and 0 duplicate member(s)
+G‚n‚ration du projet &quot;C:\Users\louis\Documents\CNED\BTS\DeuxiŠme ann‚e\AP\AP2\Help\Working\GenerateRefInfo-8aa02364-c5f4-411f-b71f-929e1b025e6b.proj&quot; termin‚e (cibles par d‚faut).
+    Last step completed in 00:00:01,1847
+</buildStep>
+<buildStep step="ApplyDocumentModel">
+Applying document model to reflection output...
+    Last step completed in 00:00:00,2295
+</buildStep>
+<buildStep step="AddApiTopicFilenames">
+Adding topic filenames to API members...
+    Last step completed in 00:00:00,2101
+</buildStep>
+<buildStep step="GenerateApiTopicManifest">
+Generating API topic manifest...
+    Last step completed in 00:00:00,2067
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00,0410
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00,0010
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00,0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file for API content...
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00,0520
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    Last step completed in 00:00:00,5625
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00,0115
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\BuildAssembler.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00,0180
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+<plugIn name="Website Table of Contents Generator" behavior="Before" priority="1000">
+Loading TOC info and adding unique IDs to parent nodes
+</plugIn>Loading configuration...
+Processing topics...
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:MediaTekDocuments.Program] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.controller] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmAuthentificationController.ControleAuthentification(System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmAuthentificationController.ControleAuthentification(System.String,System.String)] Missing &lt;param name=&quot;login&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmAuthentificationController.ControleAuthentification(System.String,System.String)] Missing &lt;param name=&quot;mdp&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.AjouterAbonnement(MediaTekDocuments.model.Abonnement)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.AjouterAbonnement(MediaTekDocuments.model.Abonnement)] Missing &lt;param name=&quot;abo&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.AjouterCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.AjouterCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;param name=&quot;cd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.CreerDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.CreerDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.CreerRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.CreerRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetAbonnement(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetAbonnement(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetAbonnementsDate] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetCommandeDocument(System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetCommandeDocument(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetDvd(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetDvd(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetLivre(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetLivre(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetRevue(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.GetRevue(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;param name=&quot;dto&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierLivre(MediaTekDocuments.dto.LivreDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierLivre(MediaTekDocuments.dto.LivreDto)] Missing &lt;param name=&quot;livre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ModifierRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ParutionDansAbonnement(System.DateTime,System.DateTime,System.DateTime)] Missing &lt;param name=&quot;dateCommande&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ParutionDansAbonnement(System.DateTime,System.DateTime,System.DateTime)] Missing &lt;param name=&quot;dateFin&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.ParutionDansAbonnement(System.DateTime,System.DateTime,System.DateTime)] Missing &lt;param name=&quot;dateParution&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.SupprimerCommande(MediaTekDocuments.model.Commande)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.SupprimerCommande(MediaTekDocuments.model.Commande)] Missing &lt;param name=&quot;cd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.SupprimerDvd(MediaTekDocuments.model.Dvd)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.SupprimerLivre(MediaTekDocuments.model.Livre)] Missing &lt;param name=&quot;livre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.controller.FrmMediatekController.SupprimerRevue(MediaTekDocuments.model.Revue)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.dal] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.AjouterAbonnement(MediaTekDocuments.model.Abonnement)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.AjouterAbonnement(MediaTekDocuments.model.Abonnement)] Missing &lt;param name=&quot;abo&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.AjouterCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.AjouterCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;param name=&quot;cd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ControleAuthentification(System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ControleAuthentification(System.String,System.String)] Missing &lt;param name=&quot;login&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ControleAuthentification(System.String,System.String)] Missing &lt;param name=&quot;mdp&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ConvertToJson(System.Object,System.Object)] Missing &lt;param name=&quot;nom&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ConvertToJson(System.Object,System.Object)] Missing &lt;param name=&quot;valeur&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CreerDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CreerDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CreerRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CreerRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetAbonnement(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetAbonnement(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetAbonnementsDate] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetAllSuivis] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetDvd(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetDvd(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetLivre(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetLivre(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetRevue(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.GetRevue(System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierDvd(MediaTekDocuments.dto.DvdDto)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierLivre(MediaTekDocuments.dto.LivreDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierLivre(MediaTekDocuments.dto.LivreDto)] Missing &lt;param name=&quot;livre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.ModifierRevue(MediaTekDocuments.dto.RevueDto)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprDvd(MediaTekDocuments.model.Dvd)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprDvd(MediaTekDocuments.model.Dvd)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprimerCommande(MediaTekDocuments.model.Commande)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprimerCommande(MediaTekDocuments.model.Commande)] Missing &lt;param name=&quot;cd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprLivre(MediaTekDocuments.model.Livre)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprLivre(MediaTekDocuments.model.Livre)] Missing &lt;param name=&quot;livre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprRevue(MediaTekDocuments.model.Revue)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.SupprRevue(MediaTekDocuments.model.Revue)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;param name=&quot;methode&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;param name=&quot;message&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.TraitementRecup``1(System.String,System.String,System.String)] Missing &lt;param name=&quot;parametres&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.UpdateCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.UpdateCommande(MediaTekDocuments.dto.CommandeDocumentDto)] Missing &lt;param name=&quot;dto&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanRead&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanWrite&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.CanConvert(System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,`0,System.Boolean,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,`0,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.CanConvert(System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,`0,System.Boolean,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,`0,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanRead&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanWrite&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Overload:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Overload:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson] Unknown reference link target &#39;M:Newtonsoft.Json.JsonConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;reader&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;objectType&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;existingValue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;hasExistingValue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;serializer&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Unknown reference link target &#39;T:Newtonsoft.Json.JsonReader&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Boolean,System.Boolean,Newtonsoft.Json.JsonSerializer)] Unknown reference link target &#39;T:Newtonsoft.Json.JsonSerializer&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;writer&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Missing &lt;param name=&quot;serializer&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Unknown reference link target &#39;T:Newtonsoft.Json.JsonWriter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:MediaTekDocuments.dal.Access.CustomBooleanJsonConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Boolean,Newtonsoft.Json.JsonSerializer)] Unknown reference link target &#39;T:Newtonsoft.Json.JsonSerializer&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.DateTimeConverterBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanRead&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanWrite&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.Culture&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.DateTimeFormat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.DateTimeStyles&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.DateTimeConverterBase.CanConvert(System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.DateTimeConverterBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.IsoDateTimeConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.IsoDateTimeConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.DateTimeConverterBase.CanConvert(System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.DateTimeConverterBase&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.IsoDateTimeConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;M:Newtonsoft.Json.Converters.IsoDateTimeConverter.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanRead&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.JsonConverter.CanWrite&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.JsonConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.Culture&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.DateTimeFormat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;P:Newtonsoft.Json.Converters.IsoDateTimeConverter.DateTimeStyles&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:MediaTekDocuments.dal.Access.CustomDateTimeConverter] Unknown reference link target &#39;T:Newtonsoft.Json.Converters.IsoDateTimeConverter&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.dto] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.DateCommande] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.IdLivreDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.IdSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.Montant] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.CommandeDocumentDto.NbExemplaire] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Duree] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.IdGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.IdPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.IdRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Image] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Realisateur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Synopsis] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.DvdDto.Titre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.Auteur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.Collection] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.IdGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.IdPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.IdRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.Image] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.ISBN] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.LivreDto.Titre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.DelaiMiseADispo] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.IdGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.IdPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.IdRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.Image] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.Periodicite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.dto.RevueDto.Titre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.manager] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.manager.ApiRest.GetInstance(System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:MediaTekDocuments.manager.ApiRest.RecupDistant(System.String,System.String,System.String)] Unknown reference link target &#39;T:Newtonsoft.Json.Linq.JObject&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.model] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Abonnement.#ctor(System.String,System.DateTime,System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Abonnement.#ctor(System.String,System.DateTime,System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;datefinabonnement&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Abonnement.#ctor(System.String,System.DateTime,System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;idrevue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Abonnement.#ctor(System.String,System.DateTime,System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;datecommande&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Abonnement.#ctor(System.String,System.DateTime,System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;montant&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Abonnement.DateFinAbonnement] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Abonnement.IdRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Categorie.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Categorie.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Categorie.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Categorie.Libelle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Commande.#ctor(System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Commande.#ctor(System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;datecommande&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Commande.#ctor(System.String,System.DateTime,System.Double)] Missing &lt;param name=&quot;montant&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Commande.DateCommande] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Commande.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Commande.Montant] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;datecommande&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;montant&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;nbexemplaire&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;idsuivi&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;suivi&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.CommandeDocument.#ctor(System.String,System.DateTime,System.Double,System.Int32,System.Int32,System.String,System.String)] Missing &lt;param name=&quot;idlivredvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.CommandeDocument.IdLivreDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.CommandeDocument.IdSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.CommandeDocument.NbExemplaire] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.CommandeDocument.Suivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;titre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idGenre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;genre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idPublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;lePublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idRayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;rayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Genre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.IdGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.IdPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.IdRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Image] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Public] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Rayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Document.Titre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.ToString] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Document.ToString] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;titre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;duree&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;realisateur&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;synopsis&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idGenre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;genre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idPublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;lePublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idRayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Dvd.#ctor(System.String,System.String,System.String,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;rayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Dvd.Duree] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Dvd.Realisateur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Dvd.Synopsis] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Etat.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Etat.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Exemplaire.#ctor(System.Int32,System.DateTime,System.String,System.String,System.String)] Missing &lt;param name=&quot;numero&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Exemplaire.#ctor(System.Int32,System.DateTime,System.String,System.String,System.String)] Missing &lt;param name=&quot;dateAchat&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Exemplaire.#ctor(System.Int32,System.DateTime,System.String,System.String,System.String)] Missing &lt;param name=&quot;photo&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Exemplaire.#ctor(System.Int32,System.DateTime,System.String,System.String,System.String)] Missing &lt;param name=&quot;idEtat&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Exemplaire.#ctor(System.Int32,System.DateTime,System.String,System.String,System.String)] Missing &lt;param name=&quot;idDocument&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Exemplaire.DateAchat] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Exemplaire.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Exemplaire.IdEtat] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Exemplaire.Numero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Exemplaire.Photo] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Genre.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Genre.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;titre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;isbn&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;auteur&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;collection&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idGenre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;genre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idPublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;lePublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idRayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Livre.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;rayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Livre.Auteur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Livre.Collection] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Livre.Isbn] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;titre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idGenre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;genre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idPublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;lePublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;idRayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.LivreDvd.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)] Missing &lt;param name=&quot;rayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Public.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Public.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Rayon.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Rayon.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;titre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;idGenre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;genre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;idPublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;lePublic&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;idRayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;rayon&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;periodicite&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Revue.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;delaiMiseADispo&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Revue.DelaiMiseADispo] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Revue.Periodicite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Service.#ctor(System.String,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Service.#ctor(System.String,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Suivi.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Suivi.#ctor(System.Int32,System.String)] Missing &lt;param name=&quot;libelle&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Suivi.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Suivi.Libelle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Utilisateur.#ctor(System.Int32,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;id&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Utilisateur.#ctor(System.Int32,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;nom&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Utilisateur.#ctor(System.Int32,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;password&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.model.Utilisateur.#ctor(System.Int32,System.String,System.String,System.Int32)] Missing &lt;param name=&quot;idService&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Utilisateur.Id] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Utilisateur.IdService] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Utilisateur.Nom] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:MediaTekDocuments.model.Utilisateur.Password] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [N:MediaTekDocuments.view] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.btnConnexion] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmAuthentification.btnConnexion_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmAuthentification.btnConnexion_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.compteurErreur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.controller] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.label1] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.label2] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.lblErreur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.pictureBox1] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.txbLogin] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmAuthentification.txbPassword] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.#ctor(System.Int32)] Missing &lt;param name=&quot;user&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.ActivationBoutonDvd(System.Boolean)] Missing &lt;param name=&quot;parametre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.ActivationBoutonLivre(System.Boolean)] Missing &lt;param name=&quot;parametre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.ActivationBoutonRevue(System.Boolean)] Missing &lt;param name=&quot;parametre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.Autorisations(System.Int32)] Missing &lt;param name=&quot;user&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgDvdListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgExemplairesListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgLivresListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.bdgRevuesListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAbonnementRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAbonnementSupprimer] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAbonnementValider] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementValider_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAbonnementValider_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAddLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAddLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAddLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAddRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAddRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAddRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAjouterDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAjouterDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAjouterDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAnnulerDVD] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerDVD_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerDVD_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAnnulerLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnAnnulerRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnAnnulerRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeModifier] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeModifier_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeModifier_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeSupprimer] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderCommande] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderCommande_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderCommande_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderSuivi_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdCommandeValiderSuivi_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnDvdNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnDvdNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnEnregisterRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregisterRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregisterRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnEnregistrerDVD] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregistrerDVD_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregistrerDVD_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnEnregistrerLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregistrerLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnEnregistrerLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresAnnulGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnlivresAnnulPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresAnnulRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeEdit] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeEdit_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeEdit_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeRechercher] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeRechercher_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeRechercher_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeSupprimer] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeSupprimer_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValidation] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValidation_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValidation_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValiderSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValiderSuivi_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnLivresCommandeValiderSuivi_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnLivresNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.BtnLivresNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnModifDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnModifLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnModifRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnModifRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireImage_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireImage_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireValider] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireValider_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionExemplaireValider_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnReceptionRechercher] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionRechercher_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnReceptionRechercher_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulGenres_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulPublics_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesAnnulRayons_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnRevuesNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnRevuesNumRecherche_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnSupprDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprDvd_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnSupprLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprLivre_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.btnSupprRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.btnSupprRevue_Click(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxDvdGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxDvdPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxDvdRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxDvdRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxLivresGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxLivresPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxLivresRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.CbxLivresRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxRevuesGenres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesGenres_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxRevuesPublics] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesPublics_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cbxRevuesRayons] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.cbxRevuesRayons_SelectedIndexChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbAbonnementRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbDvdCommandeNouveau] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbDvdCommandeSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbDvdGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbDvdPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbDvdRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbLivresCommandeAjout] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbLivresCommandeSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbLivresGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbLivresPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbLivresRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbRevueGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbRevuePublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.cmbRevueRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.CONFIRMATION] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.controller] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvAbonnementRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvDvdCommande] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvDvdListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvDvdListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvDvdListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvDvdListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvDvdListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvExemplairesListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvExemplairesListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvLivresCommandes] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvLivresListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.DgvLivresListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.DgvLivresListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.DgvLivresListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.DgvLivresListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvReceptionExemplairesListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvReceptionExemplairesListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvReceptionExemplairesListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dgvRevuesListe] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvRevuesListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvRevuesListe_ColumnHeaderMouseClick(System.Object,System.Windows.Forms.DataGridViewCellMouseEventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvRevuesListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.dgvRevuesListe_SelectionChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dtpAbonnementDebut] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dtpAbonnementFin] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.dtpReceptionExemplaireDate] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.ETATNEUF] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpAbonnement] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpAbonnementNouveau] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpDvdCommande] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.GrpDvdCommandeNouvelle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpDvdCommandesSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpDvdInfos] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpDvdRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpLivresCommandeNouvelle] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpLivresCommandes] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpLivresCommandeSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpLivresInfos] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpLivresRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpReceptionExemplaire] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpReceptionRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpRevuesInfos] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.grpRevuesRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.INTROUVABLE] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label1] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label10] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label100] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label102] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label103] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label104] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label105] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label106] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label107] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label108] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label109] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label11] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label110] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label12] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label13] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label14] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label15] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label16] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label17] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label18] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label19] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label2] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label20] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label21] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label22] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label23] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label24] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label25] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label26] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label27] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label28] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label29] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label3] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label30] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label31] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label32] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label33] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label34] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label35] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label36] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label37] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label38] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label39] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label4] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label40] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label41] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label42] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label43] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label44] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label45] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label46] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label47] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label48] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label49] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label5] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label50] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label51] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label52] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label53] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label54] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label55] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label56] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label57] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label58] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label59] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label6] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label60] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label61] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label62] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label63] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label64] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label65] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label66] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label67] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label68] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label69] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label7] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label70] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label71] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label72] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label73] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label74] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label75] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label76] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label77] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label78] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label79] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label8] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label80] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label81] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label82] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label83] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label84] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label85] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label86] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label87] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label88] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label89] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label9] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label90] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label91] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label92] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label93] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label94] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label95] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label96] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.label97] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.lesDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.lesExemplaires] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.lesLivres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.lesRevues] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.lesSuivis] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.modificatioNDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.modificationLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.modifierRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudAbonnementMontant] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudDvdCommandeExemplaire] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudDvdCommandeExemplaireSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudDvdCommandeMontant] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudDvdDuree] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudLivresCommandeExemplaire] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudLivresCommandeExemplaireSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudLivresCommandeMontant] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.nudRevueDateMiseADispo] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbDvdImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbLivresImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbReceptionExemplaireImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbReceptionExemplaireRevueImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbReceptionRevueImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.pcbRevuesImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirChampsAbonnement(MediaTekDocuments.model.Revue)] Missing &lt;param name=&quot;revue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirChampsDvdCommande(MediaTekDocuments.model.Dvd)] Missing &lt;param name=&quot;dvd&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirChampsLivresCommande(MediaTekDocuments.model.Livre)] Missing &lt;param name=&quot;livre&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirDgvAbonnement(System.Collections.Generic.List{MediaTekDocuments.model.Abonnement})] Missing &lt;param name=&quot;abonnements&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirDgvDvdCommande(System.Collections.Generic.List{MediaTekDocuments.model.CommandeDocument})] Missing &lt;param name=&quot;commandes&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirDgvLivresCommande(System.Collections.Generic.List{MediaTekDocuments.model.CommandeDocument})] Missing &lt;param name=&quot;commandes&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.RemplirRevuesListe(System.Collections.Generic.List{MediaTekDocuments.model.Revue})] Missing &lt;param name=&quot;revues&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.rtbDvdCommandeSynopsis] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabCommandeDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeDvd_Enter_1(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeDvd_Enter_1(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabCommandeLivres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeLivres_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeLivres_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabCommandeRevues] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeRevues_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabCommandeRevues_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabDvd] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabDvd_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabDvd_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabLivres] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.TabLivres_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.TabLivres_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabOngletsApplication] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabReceptionRevue] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabReceptionRevue_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabReceptionRevue_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.tabRevues] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabRevues_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.tabRevues_Enter(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementDelai] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementId] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementPeriodicite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementPublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbAbonnementTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeDuree] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeId] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandePublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeRealisateur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdCommandeTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdRealisateur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdSynopsis] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbDvdTitreRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbDvdTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbDvdTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresAuteur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCollection] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeAuteur] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeCheminImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeCollection] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeISBN] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeNumeroLivre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandePublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeSuivi] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresCommandeTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresIsbn] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbLivresTitreRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.TxbLivresTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.TxbLivresTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionExemplaireImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionExemplaireNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueDelaiMiseADispo] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueGenre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueNumero_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueNumero_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevuePeriodicite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevuePublic] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueRayon] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbReceptionRevueTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesImage] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesNumero] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesNumRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesPeriodicite] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesTitre] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.txbRevuesTitreRecherche] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbRevuesTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;sender&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:MediaTekDocuments.view.FrmMediatek.txbRevuesTitreRecherche_TextChanged(System.Object,System.EventArgs)] Missing &lt;param name=&quot;e&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:MediaTekDocuments.view.FrmMediatek.user] Missing &lt;summary&gt; documentation
+Processed 719 topic(s)
+804 warning(s)
+CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 6 of 15.
+CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 4 of 30.
+<plugIn name="Website Table of Contents Generator" behavior="After" priority="1000">
+Generating TOC fragment files
+</plugIn>    Last step completed in 00:00:12,0103
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\bulma.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.css.map -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\bulma.css.map
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\bulma.min.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\bulma.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\font-awesome.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\font-awesome.min.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\font-awesome.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ja-JP.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\ja-JP.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\ko-KR.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\ko-KR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\presentationStyle.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\presentationStyle.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\vs.min.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\vs.min.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-CN.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\zh-CN.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\css\zh-TW.css -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\css\zh-TW.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\icons\favicon.ico -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\icons\favicon.ico
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\clipboard.min.js -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\scripts\clipboard.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\highlight.min.js -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\scripts\highlight.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\jquery-3.5.1.min.js -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\scripts\jquery-3.5.1.min.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\scripts\presentationStyle.js -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\scripts\presentationStyle.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.ttf -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-brands-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-brands-400.woff2 -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-brands-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.ttf -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-regular-400.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-regular-400.woff2 -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-regular-400.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.ttf -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-solid-900.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-solid-900.woff2 -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-solid-900.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.ttf -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-v4compatibility.ttf
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\webfonts\fa-v4compatibility.woff2 -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\webfonts\fa-v4compatibility.woff2
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\GeneralError.html -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\GeneralError.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\index.html -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\index.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\PageNotFound.html -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\PageNotFound.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\search.html -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\search.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.aspx -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\SearchHelp.aspx
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.inc.php -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\SearchHelp.inc.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.php -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\SearchHelp.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\Web.Config -&gt; C:\Users\louis\Documents\CNED\BTS\Deuxi&#232;me ann&#233;e\AP\AP2\Help\Working\Output\Website\Web.Config
+    Last step completed in 00:00:00,3237
+</buildStep>
+<buildStep step="GenerateFullTextIndex">
+Generating full-text index for the website...
+
+    Last step completed in 00:00:00,5100
+</buildStep>
+<buildStep step="CopyingWebsiteFiles">
+Copying website files to output folder...
+
+Copied 500 files
+Copied 864 files for the website content
+    Last step completed in 00:00:00,9130
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00,1641
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 05/02/2026 01:30:54.  Total time: 00:00:17,3738
+
+</buildStep>
+</shfbBuild>
